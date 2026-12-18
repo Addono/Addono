@@ -8,3 +8,7 @@ updates:
     labels:
       - 'Github Actions'
       - 'dependencies'
+    ignore:
+      # lowlighter/metrics@v4 is an unfinished draft branch without action.yml
+      - dependency-name: 'lowlighter/metrics'
+        update-types: ['version-update:semver-major']
